@@ -9,3 +9,75 @@
 
 # Elytra
 ![elytra](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/b2e35203-288f-4e15-81d6-f70ed82395cd)
+
+# Enchanted golden apple
+
+# End portal frame
+
+# Glow berries
+
+# Name tag
+
+# Froglights
+
+## Ochre froglight
+
+## Pearlescent froglight
+
+## Verdant Froglight
+
+# Saddle
+
+# Spawner
+
+# Totel of undying
+
+# Trident
+
+# Horse armors
+
+## Diamond horse armor
+
+## Golden horse armor
+
+## Iron horse armor
+
+## Leather horse armor
+
+# Spawn eggs
+
+## Blaze
+
+## Chicken
+
+## Cod
+
+## Cow
+
+## Creeper
+
+## Dolphin
+
+## Enderman
+
+## Iron golem
+
+## Pig
+
+## Piglin
+
+## Pufferfish
+
+## Rabbit
+
+## Salmon
+
+## Sheep
+
+## Skeleton
+
+## Tropical fish
+
+## Wither skeleton
+
+## Zombie
