@@ -62,8 +62,10 @@
 # Spawn eggs
 
 ## Blaze
+![blaze_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/c75f674b-dc12-4452-b493-06c88101c379)
 
 ## Chicken
+![chicken_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/84938501-795a-42a7-b96f-9bffcb19e333)
 
 ## Cod
 
