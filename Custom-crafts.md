@@ -101,11 +101,16 @@
 ![salmon_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/5d82f331-a834-488f-ab2a-ec52a6a9eebf)
 
 ## Sheep
+![sheep_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/b8e2fc86-a0a1-4178-bf66-07625dde6bcd)
 
 ## Skeleton
+![skeleton_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/b747741f-54d2-4a0c-aa52-a0a060cf7542)
 
 ## Tropical fish
+![tropical_fish_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/9b1b8671-5e8e-41e8-b1c7-c5af28082eda)
 
 ## Wither skeleton
+![wither_skeleton_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/378a1070-e759-4240-b9f8-4c8cd5e1e7f5)
 
 ## Zombie
+![zombie_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/9c4de185-3bc3-4b8e-b8ee-83a10cbacc8d)
