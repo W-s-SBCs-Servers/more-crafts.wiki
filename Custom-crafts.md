@@ -68,6 +68,7 @@
 ![chicken_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/84938501-795a-42a7-b96f-9bffcb19e333)
 
 ## Cod
+![cod_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/7fc9f3f3-26f5-4b53-b2a2-fa0797601cca)
 
 ## Cow
 
