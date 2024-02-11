@@ -28,8 +28,10 @@
 ![ochre_froglight](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/1805c365-9ff7-4016-9ad5-48cc521a594f)
 
 ## Pearlescent froglight
+![pearlescent_froglight](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/93634771-66c9-4f3a-a34c-d3ac8a47216b)
 
 ## Verdant Froglight
+![verdant_froglight](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/617283be-1355-473b-9c3d-2101737466b6)
 
 # Saddle
 
