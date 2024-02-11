@@ -86,14 +86,19 @@
 ![iron_golem_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/36ec8c58-b3d8-4339-9340-2f9b3c7bbc1e)
 
 ## Pig
+![pig_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/f9d94044-35e9-4981-811b-2d33698c6710)
 
 ## Piglin
+![piglin_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/76b70a6f-1956-4cfc-a760-eda6e04c2809)
 
 ## Pufferfish
+![pufferfish_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/ffd63aac-17e2-482c-b6cb-702e2eb876d0)
 
 ## Rabbit
+![rabbit_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/f9eca79d-8069-4824-b89f-31c23b9441e7)
 
 ## Salmon
+![salmon_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/5d82f331-a834-488f-ab2a-ec52a6a9eebf)
 
 ## Sheep
 
