@@ -71,12 +71,16 @@
 ![cod_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/7fc9f3f3-26f5-4b53-b2a2-fa0797601cca)
 
 ## Cow
+![cow_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/c75480b3-061a-4456-82d3-b6596199b76d)
 
 ## Creeper
+![creeper_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/d7b5befa-1c38-4790-9d5d-c573d18f4a82)
 
 ## Dolphin
+![dolphin_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/8b64398a-2468-4185-820e-fde78aaa2d6e)
 
 ## Enderman
+![enderman_spawn_egg](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/b7133c69-d42c-466e-a8c9-55f12cbf4fc5)
 
 ## Iron golem
 
