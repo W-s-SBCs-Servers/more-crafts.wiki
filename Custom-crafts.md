@@ -48,12 +48,16 @@
 # Horse armors
 
 ## Diamond horse armor
+![diamond_horse_armor](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/2f65726e-68e0-4665-a4d7-9fc9b61f22ab)
 
 ## Golden horse armor
+![golden_horse_armor](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/c8de213e-f8e8-4877-8d54-09037630e896)
 
 ## Iron horse armor
+![iron_horse_armor](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/753cfe43-25f7-492f-9829-0be386d6a7fe)
 
 ## Leather horse armor
+![leather_horse_armor](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/1c4e8033-a561-43cc-b72c-65b749b5070e)
 
 # Spawn eggs
 
