@@ -34,12 +34,16 @@
 ![verdant_froglight](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/617283be-1355-473b-9c3d-2101737466b6)
 
 # Saddle
+![saddle](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/05842fcb-de4c-49fe-97f1-a08497db0c44)
 
 # Spawner
+![spawner](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/d0e2bf4b-935d-477f-a233-043648cc6015)
 
-# Totel of undying
+# Totem of undying
+![totem_of_undying](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/919ff510-2dc6-4650-a416-eabd3221fb0a)
 
 # Trident
+![trident](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/55b4ef8e-f58a-494e-815b-b949815386d0)
 
 # Horse armors
 
