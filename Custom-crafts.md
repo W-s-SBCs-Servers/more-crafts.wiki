@@ -11,16 +11,21 @@
 ![elytra](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/b2e35203-288f-4e15-81d6-f70ed82395cd)
 
 # Enchanted golden apple
+![enchanted_golden_apple](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/45371bfc-2f4e-4deb-81d6-34666c06d538)
 
 # End portal frame
+![end_portal_frame](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/526914aa-d15c-4e83-8c41-26e7b7dfce8d)
 
 # Glow berries
+![glow_berries](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/aa8c10c6-b203-48ba-a9f0-a7693b5df0bd)
 
 # Name tag
+![name_tag](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/aff9cfc1-a7ad-4815-918e-598df36ac0cd)
 
 # Froglights
 
 ## Ochre froglight
+![ochre_froglight](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/1805c365-9ff7-4016-9ad5-48cc521a594f)
 
 ## Pearlescent froglight
 
