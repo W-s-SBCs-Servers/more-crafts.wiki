@@ -4,8 +4,11 @@
 # Bell
 ![bell](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/111a66b7-8273-49f6-a2a6-7332b6874217)
 
-# Experience bottle
+# Bottle o' Enchanting
 ![experience_bottle](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/3bc01991-d720-4148-98e7-3305c953bc2e)
+
+# Bundle
+![crafting-grid](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/4f8a5cf7-9d96-4304-ab3f-1d5dd33f91fc)
 
 # Elytra
 ![elytra](https://github.com/W-s-SBCs-Servers/more-crafts/assets/10519369/b2e35203-288f-4e15-81d6-f70ed82395cd)
